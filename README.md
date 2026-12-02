@@ -68,7 +68,7 @@
 | **12** | **System Design** | Scalability, Caching Patterns, CAP & PACELC, Sharding, Kafka & Event-Driven Architecture, ByteByteGo Vol 1 & 2, Geohash, Double-Entry Ledger, 4-Step Framework | [system-design/](system-design/README.md) \| [Cheat Sheet](system-design/summary.md) |
 | **13** | **Web & API Security** | OWASP Top 10, Authentication & Session Hijacking, OAuth2 & PKCE, OIDC, JWT Security, Cryptography (AES-GCM, TLS 1.3), DevSecOps, STRIDE/DREAD | [security/](security/README.md) \| [Cheat Sheet](security/summary.md) |
 | **14** | **Rust Systems** | Ownership, Borrowing & Lifetimes, Structs & Enums, Pattern Matching, Generics & Traits, Fearless Concurrency (Send/Sync, Arc/Mutex), Smart Pointers | [rust/](rust/README.md) \| [Cheat Sheet](rust/summary.md) |
-| **15** | **RMIT Hackathon 2026** | Security × Generative AI × Low-Resource Languages (Kaggle Playbook, Red/Blue Teaming, RAG Triad, Quantization NF4, 5-Minute Pitching) | [hackathon-rmit-2026/](hackathon-rmit-2026/README.md) \| [Master Handbook](hackathon-rmit-2026/MASTER_HANDBOOK_RMIT_2026.md) |
+| **15** | **RMIT Hackathon 2026** | Security × Generative AI × Low-Resource Languages (Kaggle Playbook, Red/Blue Teaming, RAG Triad, Quantization NF4, 5-Minute Pitching) | [hackathon-rmit-2026/](hackathon-rmit-2026/README.md) \| [Master Handbook](hackathon-rmit-2026/MASTER_HANDBOOK_RMIT_2026.md) \| [RAG Guides](RAG/README.md) |
 | **16** | **SWT301 - Software Testing** | Automated test case generation using LLMs, Prompt engineering for software testing, 2-slide defense presentation script | [swt301/](swt301/CAN_LLM_GENERATE_TEST_CASES.md) \| [Presentation Script](swt301/SCRIPT_THUYET_TRINH_2_SLIDES.md) |
 | **17** | **Matt Pocock Agent Skills** | Standardized agent skill suites (TDD, Code Review, Refactoring, Best Practices) from Matt Pocock for AI coding assistants | [mattpocock-skills/](mattpocock-skills/README.md) \| [Scope & Rules](mattpocock-skills/SCOPE.md) |
 | **18** | **Clean Architecture & Application Architecture** | Dependency Rule, .NET architectural boundaries, Hexagonal Architecture, DDD/CQRS, Vertical Slice, Transactions, Architecture testing, ADRs, and Migration | [clean-architecture/](clean-architecture/README.md) \| [Cheat Sheet](clean-architecture/summary.md) \| [18 Sources](clean-architecture/sources.md) |
@@ -150,6 +150,7 @@ revision-document/
 ├── javascript/                   # 11 JavaScript modules from fundamentals to meta-programming
 ├── mattpocock-skills/            # Agent skill suite curated from Matt Pocock
 ├── nextjs/                       # 4 Next.js App Router, RSC & Server Actions modules
+├── RAG/                          # RAG architecture, evaluation & hands-on guides
 ├── react/                        # 4 Modern React, Hooks, State & Profiler modules
 ├── rust/                         # 5 Rust systems programming modules
 ├── security/                     # 8 Web Security, OWASP Top 10 & DevSecOps modules
